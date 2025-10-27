@@ -1,0 +1,118 @@
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #dff6ff, #ffffff);
+    color: #1d3557;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #1d3557, #457b9d);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav a {
+    color: #f1faee;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Section principale */
+main {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.weather-card {
+    background: white;
+    border-radius: 18px;
+    padding: 40px 30px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.weather-card:hover {
+    transform: scale(1.02);
+}
+
+.icon {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+/* 🌡️ Animation de la température */
+.temp {
+    font-size: 70px;
+    color: #e63946;
+    font-weight: bold;
+    animation: pulse 2.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.08); opacity: 0.9; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.info {
+    color: #457b9d;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* Cartes d'informations */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.mini-card {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 20px;
+    width: 180px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.mini-card:hover {
+    background: #e9f2ff;
+}
+
+.mini-card h3 {
+    margin: 10px 0 5px;
+    color: #1d3557;
+}
+
+/* Pied de page */
+footer {
+    background: linear-gradient(90deg, #457b9d, #1d3557);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+footer a {
+    color: #f1faee;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
